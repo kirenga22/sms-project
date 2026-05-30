@@ -90,3 +90,4 @@ App runs at: **http://localhost:5173**
 - **products** — id, name, category, unit, unit_price, description
 - **warehouses** — id, name, location, capacity, manager
 - **stock_transactions** — id, product_id, warehouse_id, transaction_type, quantity, unit_price, total_amount (generated), notes, transaction_date
+"# sms-project" 
